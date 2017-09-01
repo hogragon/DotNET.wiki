@@ -1,0 +1,3 @@
+Welcome to the DotNET wiki!
+## SOLID PRINCIPLE
+## NAMING CONVENTION
