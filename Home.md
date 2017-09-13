@@ -7,5 +7,7 @@ Another thing is we can control the style of UI elements like the way we handle 
 
 About data binding, I tried the XMLProvider inside the Grid and realized that we need to put those markup code before any UI components which will use those data for binding. I guess that happened because the compiler process line by line from top to the bottom, and it can not find the definition of data binding if we don't put that information before the component.
 
+I think Microsoft wants to build the UI layout definition standard for every device which uses Window OS in the future. That's a good choice to avoid the fragment in the market and reduce a ton of work for developers.
+
 ## SOLID PRINCIPLE
 ## NAMING CONVENTION
